@@ -1,0 +1,57 @@
+/*
+Theme Name: noticias_Gael
+Theme URL: https://Example.com/
+Author: Gael
+Description: Tema hecho por Gael
+Version: 1.0
+*/
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px; 
+    background-color: #f00; 
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px; 
+    background-color: #ff6969; 
+}
+
+header .logo img {
+  max-height: 60px;
+  height: auto;
+  width: auto;
+}
+
+.main-nav {
+    align-self: center;
+}
+
+.contenido {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contenido>div {
+    max-width: 500px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    justify-self: center;
+}
+
+.contenido img {
+    max-width: 50%;
+    height: auto;
+    display: block;
+    margin-left: 100px;
+}
+
